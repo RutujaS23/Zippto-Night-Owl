@@ -1,0 +1,2 @@
+model,training_days_for_holdout,holdout_days,holdout_mape_pct,holdout_rmse_orders_per_day,forecast_start,forecast_end,forecast_28_day_total,warning
+Holt-Winters additive trend + additive 7-day seasonality,42,14,4.61360386539673,26.698343820385052,2026-11-23,2026-12-20,13432.928522824603,"Short 8-week history; forecast is directional. Daily interval uses 1.96 x holdout RMSE and is approximate, not a full state-space prediction interval."

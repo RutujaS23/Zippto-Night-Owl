@@ -1,0 +1,13 @@
+question_id,answer,query_id,notes
+Q01,"316,981 delivered orders",Q01,All 16 weeks; one row per order ID; test orders excluded.
+Q02,"Bengaluru: ₹32,123,771.74; Mumbai: ₹29,164,027.49; Gurugram: ₹17,017,372.66; Hyderabad: ₹16,815,852.52",Q02,Net GMV = delivered-order GMV plus linked negative refund rows; ranked descending.
+Q03,"29,343 / 173,726 = 16.89%",Q03,Night is 00:00–03:59 IST; denominator is cleaned delivered orders since launch.
+Q04,Night ₹475.08; Day ₹575.30,Q04,Arithmetic mean of GMV on cleaned delivered orders.
+Q05,Night 80.31%; Day 66.58%,Q05,Delivered minutes <= promised minutes.
+Q06,Night ₹-21.52/order; Day ₹97.17/order,Q06,"Night cost includes all 896 store-nights (₹2,060,800.00 fixed cost; 0 empty). Net revenue = 22%*(GMV-discount)+delivery fee."
+Q07,Hyderabad: ₹-52.14/night order,Q07,City-level night CM includes all four night-enabled stores' fixed costs across the full 56-night window.
+Q08,"7,687 / 8,968 = 85.72%",Q08,Night customers with at least two cleaned delivered night orders divided by customers with at least one.
+Q09,Night 2.72%; Day 1.81%,Q09,Absolute value of linked negative refund GMV divided by parent delivered-order GMV.
+Q10,"3,702 duplicate extra rows removed",Q10,"3,702 repeated IDs; each duplicate group reconciles with zero transaction-field conflicts after normalisation."
+Q11,"102,224 raw rows",Q11,Timestamp strings marked UTC with Z/UTC offset; all were legacy_pos rows and converted to IST.
+Q12,Free delivery 0.7467 night orders/assigned user; control 0.6501; lift 14.85%,Q12,"All 42,000 assigned users retained in denominator; zero night orders assigned to non-buyers."

@@ -1,0 +1,149 @@
+{
+  "dataset": {
+    "raw_order_rows": 340249,
+    "unique_order_ids_after_dedup": 336547,
+    "delivered_orders_all_16_weeks": 316981,
+    "launch_delivered_orders": 173726,
+    "launch_start_ist": "2026-09-28 00:00:00",
+    "launch_end_ist": "2026-11-22 23:59:33",
+    "analysis_days": 56,
+    "night_enabled_stores": 16,
+    "store_nights": 896,
+    "empty_store_nights": 0
+  },
+  "data_quality": {
+    "duplicate_extra_rows_removed": 3702,
+    "duplicate_ids": 3702,
+    "duplicate_exact_rows": 1133,
+    "duplicate_conflicting_ids": 0,
+    "city_variant_rows_raw": 102359,
+    "utc_stamped_rows_raw": 102224,
+    "test_rows_raw": 917,
+    "unique_test_orders_removed": 900,
+    "refund_rows_unique": 10005,
+    "refund_rows_unlinked": 0,
+    "customer_fk_missing_before_test_removal": 900,
+    "customer_fk_missing_after_test_removal": 0
+  },
+  "business_metrics": {
+    "night_orders": 29343,
+    "day_orders": 144383,
+    "night_share_pct": 16.890390615106547,
+    "aov_night": 475.07597246361996,
+    "aov_day": 575.3007707278558,
+    "on_time_night_pct": 80.31216985311659,
+    "on_time_day_pct": 66.58401612378188,
+    "night_repeat_customers": 7687,
+    "night_customers": 8968,
+    "night_repeat_rate_pct": 85.71587867975022,
+    "refund_rate_night_pct": 2.718752410706824,
+    "refund_rate_day_pct": 1.8103980846462955,
+    "net_gmv_launch": 95121024.41,
+    "night_contribution_margin_per_order": -21.521774515216574,
+    "day_contribution_margin_per_order": 97.17427785265578,
+    "night_contribution_margin_total": -631513.4295999999,
+    "day_contribution_margin_total": 14030313.7592,
+    "night_store_cost_total": 2060800.0,
+    "night_store_cost_per_order_average": 70.23140101557442,
+    "night_store_nights": 896,
+    "empty_night_store_nights": 0
+  },
+  "experiment": {
+    "primary_metric": "Night delivered orders per assigned customer",
+    "free_delivery": {
+      "assigned_users": 21098,
+      "night_orders": 15754,
+      "night_orders_per_assigned_user": 0.74670584889563,
+      "night_conversion_pct": 21.528106929566786,
+      "orders_per_night_buyer": 3.468516072214883,
+      "night_aov": 475.53594071346964,
+      "variable_cm_per_order": 37.25838391519614,
+      "fully_loaded_cm_per_order": -32.9136692257006,
+      "variable_cm_per_assigned_user": 27.821053189875816,
+      "fully_loaded_cm_per_assigned_user": -24.576829319446738,
+      "pre_launch_orders_per_user": 3.40757417764717,
+      "pre_launch_gmv_per_user": 1961.7794449710875
+    },
+    "control": {
+      "assigned_users": 20902,
+      "night_orders": 13589,
+      "night_orders_per_assigned_user": 0.6501291742416994,
+      "night_conversion_pct": 21.17500717634676,
+      "orders_per_night_buyer": 3.070266606416629,
+      "night_aov": 474.54272205460296,
+      "variable_cm_per_order": 61.98528149238354,
+      "fully_loaded_cm_per_order": -8.314922703533204,
+      "variable_cm_per_assigned_user": 40.298439871782605,
+      "fully_loaded_cm_per_assigned_user": -5.405773831131601,
+      "pre_launch_orders_per_user": 3.4141230504257964,
+      "pre_launch_gmv_per_user": 1972.910631996938
+    },
+    "differences_free_minus_control": {
+      "orders_per_assigned_user": 0.0965766746539306,
+      "orders_per_assigned_user_lift_pct": 14.854997818945147,
+      "night_conversion_percentage_points": 0.3530997532200253,
+      "night_aov": 0.9932186588666809,
+      "variable_cm_per_order": -24.7268975771874,
+      "fully_loaded_cm_per_order": -24.598746522167396,
+      "variable_cm_per_assigned_user": -12.47738668190679,
+      "fully_loaded_cm_per_assigned_user": -19.171055488315137
+    },
+    "confidence_intervals_95": {
+      "orders_per_user_diff": [
+        0.0666070830939365,
+        0.12501374395010637
+      ],
+      "orders_per_user_lift_pct": [
+        10.015981856965308,
+        19.721950892010398
+      ],
+      "conversion_diff": [
+        -0.004425245578364036,
+        0.011133117851391944
+      ],
+      "aov_diff": [
+        -4.124782530639874,
+        6.257900771396229
+      ],
+      "variable_cm_per_order_diff": [
+        -25.868778085840606,
+        -23.556893592982973
+      ],
+      "full_cm_per_order_diff": [
+        -26.11563859640253,
+        -22.991149949641002
+      ],
+      "variable_cm_per_user_diff": [
+        -14.150847912806446,
+        -10.787571511615296
+      ],
+      "full_cm_per_user_diff": [
+        -20.424178694644823,
+        -17.789376726112508
+      ]
+    },
+    "tests": {
+      "frequency_user_level_welch_p": 1.6609750493178342e-10,
+      "conversion_two_proportion_z_p": 0.3772794577213896,
+      "conversion_difference_newcombe_95": [
+        -0.004307785661375491,
+        0.01136827649796898
+      ],
+      "aov_buyer_user_average_welch_p": 0.8844623442198324,
+      "variable_margin_user_level_welch_p": 5.502783936402812e-48,
+      "variable_margin_per_order_buyer_user_average_welch_p": 2.4375935726532378e-282
+    },
+    "assignment_delivery_fee_compliance": {
+      "control_night_orders_delivery_fee_mean": 25.0,
+      "free_delivery_night_orders_delivery_fee_mean": 0.0,
+      "control_night_orders_with_zero_fee": 0,
+      "free_night_orders_with_positive_fee": 0
+    },
+    "interpretation": "Free delivery increased order frequency, not the share of users who ordered. It reduced contribution margin because the \u20b925 night delivery fee was waived; frequency benefit fades by week 8."
+  },
+  "forecast": {
+    "holdout_mape_pct": 4.61360386539673,
+    "holdout_rmse": 26.698343820385052,
+    "forecast_28_day_total": 13432.928522824603
+  }
+}

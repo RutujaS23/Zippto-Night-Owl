@@ -1,0 +1,5 @@
+check,free_delivery,control,statistic,p_value,interpretation
+Allocation vs 50/50,21098.0,20902.0,0.9146666666666666,0.33887923920748797,No evidence of allocation imbalance.
+City mix balance,,,2.4061572696258606,0.4924894781041237,No evidence of city allocation imbalance.
+Pre-launch delivered orders per user,3.40757417764717,3.4141230504257964,-0.22024504216871033,0.8256813902954211,No meaningful pre-period order imbalance.
+Pre-launch GMV per user,1961.7794449710875,1972.910631996938,-0.6223378789630087,0.5337231001392788,No meaningful pre-period GMV imbalance.

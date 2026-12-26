@@ -1,0 +1,3 @@
+cohort,customers,day_orders,night_orders,mean_day_orders_per_user,mean_total_orders_per_user
+Night user,8968,30842,29343,3.4391168599464765,6.711083853702052
+No night order,28612,113541,0,3.9683000139801483,3.9683000139801483
